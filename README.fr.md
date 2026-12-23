@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Guides-7_%C3%A0_la_demande-4A4843?style=flat-square" alt="7 guides"/>
   <img src="https://img.shields.io/badge/Mod%C3%A8les-13_CLI-4A4843?style=flat-square" alt="13 modèles CLI"/>
   <img src="https://img.shields.io/badge/Langues-EN_|_ZH_|_FR_|_KO_|_JA-1B365D?style=flat-square" alt="5 langues"/>
+  <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Patreon-Soutenir_Cecil-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Soutenir sur Patreon"/></a>
 </p>
 
 ```bash
@@ -163,14 +164,13 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ## 🎁 Soutenir le projet
 
-Si **Consulting PM Toolkit** vous fait gagner des heures de préparation exécutive, n'hésitez pas à ajouter une **Star** au dépôt ou à offrir un café à Cecil pour soutenir les prochaines mises à jour !
+Si **Consulting PM Toolkit** vous fait gagner des heures de préparation exécutive, n'hésitez pas à ajouter une **Star** au dépôt ou à soutenir Cecil via **Patreon** (international) ou **WeChat** (Chine) !
 
 <div align="center">
 
-| Soutien WeChat (Cecil) |
-| :---: |
-| <img src="assets/wechat-reward.jpg" alt="Code de soutien WeChat - Cecil" width="240" /> |
-| *Scanner avec WeChat pour offrir un café* ☕ |
+| 🌍 International · Patreon | 🇨🇳 Chine · Soutien WeChat |
+| :---: | :---: |
+| <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Become_a_Patron-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Soutenir sur Patreon"/></a><br/><br/>[patreon.com/c/cecilyin](https://www.patreon.com/c/cecilyin)<br/><br/>*Soutien par carte bancaire ou PayPal* ☕ | <img src="assets/wechat-reward.jpg" alt="Code de soutien WeChat - Cecil" width="200" /><br/>*Scanner avec WeChat pour offrir un café* ☕ |
 
 </div>
 

@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/参考手册-7_份按需加载-4A4843?style=flat-square" alt="7 Playbooks"/>
   <img src="https://img.shields.io/badge/台账模板-13_套一键生成-4A4843?style=flat-square" alt="13 Templates"/>
   <img src="https://img.shields.io/badge/多语言-EN_|_ZH_|_FR_|_KO_|_JA-1B365D?style=flat-square" alt="5 Languages"/>
+  <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Patreon-支持作者-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Patreon 支持"/></a>
 </p>
 
 ```bash
@@ -163,14 +164,13 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ## 🎁 欢迎打赏
 
-如果 **Consulting PM Toolkit** 帮你省下了大量项目规划与高层汇报的时间，欢迎点一个免费的 **Star** 支持项目发展，或者请 Cecil 喝杯咖啡，助力持续打磨开源工具包！
+如果 **Consulting PM Toolkit** 帮你省下了大量项目规划与高层汇报的时间，欢迎点一个免费的 **Star**，或通过 **微信赞赏（国内）** / **Patreon（海外）** 请 Cecil 喝杯咖啡，助力持续打磨开源工具包！
 
 <div align="center">
 
-| 微信赞赏（Cecil） |
-| :---: |
-| <img src="assets/wechat-reward.jpg" alt="微信赞赏码 - Cecil" width="240" /> |
-| *微信扫一扫，请作者喝杯咖啡* ☕ |
+| 🇨🇳 国内 · 微信赞赏（Cecil） | 🌍 海外 · Patreon |
+| :---: | :---: |
+| <img src="assets/wechat-reward.jpg" alt="微信赞赏码 - Cecil" width="200" /><br/>*微信扫一扫，请作者喝杯咖啡* ☕ | <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Become_a_Patron-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="在 Patreon 上支持 Cecil"/></a><br/><br/>[patreon.com/c/cecilyin](https://www.patreon.com/c/cecilyin)<br/><br/>*支持海外信用卡 / PayPal 赞助* ☕ |
 
 </div>
 

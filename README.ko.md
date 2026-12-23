@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Playbooks-7_온디맨드-4A4843?style=flat-square" alt="7 Playbooks"/>
   <img src="https://img.shields.io/badge/Trackers-13_CLI_템플릿-4A4843?style=flat-square" alt="13 CLI Templates"/>
   <img src="https://img.shields.io/badge/Languages-EN_|_ZH_|_FR_|_KO_|_JA-1B365D?style=flat-square" alt="5 Languages"/>
+  <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Patreon-Cecil_후원하기-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Patreon 후원"/></a>
 </p>
 
 ```bash
@@ -163,14 +164,13 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ## 🎁 프로젝트 후원하기
 
-**Consulting PM Toolkit**이 프로젝트 기획과 임원 보고 준비 시간을 줄여 주었다면, 저장소에 **Star**를 눌러 주시거나 Cecil에게 커피 한 잔을 선물해 지속적인 오픈소스 업데이트를 응원해 주세요!
+**Consulting PM Toolkit**이 프로젝트 기획과 임원 보고 준비 시간을 줄여 주었다면, 저장소에 **Star**를 눌러 주시거나 **Patreon**(글로벌) 또는 **WeChat**(중국)으로 Cecil을 응원해 주세요!
 
 <div align="center">
 
-| 위챗(WeChat) 후원 (Cecil) |
-| :---: |
-| <img src="assets/wechat-reward.jpg" alt="WeChat 후원 코드 - Cecil" width="240" /> |
-| *WeChat으로 스캔하여 커피 한 잔 응원하기* ☕ |
+| 🌍 글로벌 · Patreon | 🇨🇳 중국 · WeChat 후원 |
+| :---: | :---: |
+| <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Become_a_Patron-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon에서 후원하기"/></a><br/><br/>[patreon.com/c/cecilyin](https://www.patreon.com/c/cecilyin)<br/><br/>*해외 카드 / PayPal 후원 가능* ☕ | <img src="assets/wechat-reward.jpg" alt="WeChat 후원 코드 - Cecil" width="200" /><br/>*WeChat으로 스캔하여 커피 한 잔 응원하기* ☕ |
 
 </div>
 

@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Playbooks-7_オンデマンド-4A4843?style=flat-square" alt="7 Playbooks"/>
   <img src="https://img.shields.io/badge/Trackers-13_CLIテンプレート-4A4843?style=flat-square" alt="13 CLI Templates"/>
   <img src="https://img.shields.io/badge/Languages-EN_|_ZH_|_FR_|_KO_|_JA-1B365D?style=flat-square" alt="5 Languages"/>
+  <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Patreon-Cecil_を応援-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Patreon で応援"/></a>
 </p>
 
 ```bash
@@ -163,14 +164,13 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ## 🎁 プロジェクトを応援する
 
-**Consulting PM Toolkit** がプロジェクト計画や経営層向け報告の準備時間短縮に役立ちましたら、リポジトリへの **Star** や、Cecil へのコーヒー1杯のサポートで継続的なオープンソース開発を応援していただけると嬉しいです！
+**Consulting PM Toolkit** がプロジェクト計画や経営層向け報告の準備時間短縮に役立ちましたら、リポジトリへの **Star** や、**Patreon**（海外）/ **WeChat**（中国）からのサポートで Cecil を応援していただけると嬉しいです！
 
 <div align="center">
 
-| WeChat 投げ銭コード（Cecil） |
-| :---: |
-| <img src="assets/wechat-reward.jpg" alt="WeChat サポートコード - Cecil" width="240" /> |
-| *WeChat でスキャンしてコーヒーを贈る* ☕ |
+| 🌍 海外 · Patreon | 🇨🇳 中国 · WeChat 投げ銭 |
+| :---: | :---: |
+| <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Become_a_Patron-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon で応援する"/></a><br/><br/>[patreon.com/c/cecilyin](https://www.patreon.com/c/cecilyin)<br/><br/>*クレジットカード / PayPal でサポート可能* ☕ | <img src="assets/wechat-reward.jpg" alt="WeChat サポートコード - Cecil" width="200" /><br/>*WeChat でスキャンしてコーヒーを贈る* ☕ |
 
 </div>
 

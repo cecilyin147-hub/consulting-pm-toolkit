@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/Playbooks-7_On--Demand-4A4843?style=flat-square" alt="7 On-Demand Playbooks"/>
   <img src="https://img.shields.io/badge/Trackers-13_CLI_Templates-4A4843?style=flat-square" alt="13 CLI Templates"/>
   <img src="https://img.shields.io/badge/Languages-EN_|_ZH_|_FR_|_KO_|_JA-1B365D?style=flat-square" alt="5 Languages"/>
+  <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Patreon-Support_Cecil-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Support on Patreon"/></a>
 </p>
 
 ```bash
@@ -163,14 +164,13 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ## 🎁 Support This Project
 
-If **Consulting PM Toolkit** saves you hours of executive prep, please consider giving the repository a **Star** — or buying Cecil a coffee to support continued open-source updates!
+If **Consulting PM Toolkit** saves you hours of executive prep, please consider giving the repository a **Star** — or supporting Cecil via **Patreon** (Global) or **WeChat** (China) to fund ongoing open-source updates!
 
 <div align="center">
 
-| WeChat Reward (Cecil) |
-| :---: |
-| <img src="assets/wechat-reward.jpg" alt="WeChat Reward Code - Cecil" width="240" /> |
-| *Scan with WeChat to buy me a coffee* ☕ |
+| 🌍 Global · Patreon | 🇨🇳 China · WeChat Reward |
+| :---: | :---: |
+| <a href="https://www.patreon.com/c/cecilyin"><img src="https://img.shields.io/badge/Become_a_Patron-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Become a Patron on Patreon"/></a><br/><br/>[patreon.com/c/cecilyin](https://www.patreon.com/c/cecilyin)<br/><br/>*Monthly or one-time support via card / PayPal* ☕ | <img src="assets/wechat-reward.jpg" alt="WeChat Reward Code - Cecil" width="200" /><br/>*Scan with WeChat to buy me a coffee* ☕ |
 
 </div>
 
