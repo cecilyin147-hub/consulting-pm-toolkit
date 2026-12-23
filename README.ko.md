@@ -137,6 +137,45 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ---
 
+## 📊 프로젝트 통계
+
+<div align="center">
+
+<p>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/stargazers"><img src="https://img.shields.io/github/stars/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Stars"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/network/members"><img src="https://img.shields.io/github/forks/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Forks"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/issues"><img src="https://img.shields.io/github/issues/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="GitHub Issues"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/commits/main"><img src="https://img.shields.io/github/last-commit/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=166534" alt="Last Commit"/></a>
+  <img src="https://img.shields.io/github/repo-size/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="Repo Size"/>
+</p>
+
+<a href="https://www.star-history.com/#cecilyin147-hub/consulting-pm-toolkit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" width="100%" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+## 🎁 프로젝트 후원하기
+
+**Consulting PM Toolkit**이 프로젝트 기획과 임원 보고 준비 시간을 줄여 주었다면, 저장소에 **Star**를 눌러 주시거나 Cecil에게 커피 한 잔을 선물해 지속적인 오픈소스 업데이트를 응원해 주세요!
+
+<div align="center">
+
+| 위챗(WeChat) 후원 (Cecil) |
+| :---: |
+| <img src="assets/wechat-reward.jpg" alt="WeChat 후원 코드 - Cecil" width="240" /> |
+| *WeChat으로 스캔하여 커피 한 잔 응원하기* ☕ |
+
+</div>
+
+---
+
 ## 기여 및 라이선스
 
 PR과 이슈 제안을 환영합니다. `SKILL.md`는 120줄 이하로 간결하게 유지하고, 상세 가이드는 `references/`에 배치한 뒤 압박 시나리오로 검증해 주세요.

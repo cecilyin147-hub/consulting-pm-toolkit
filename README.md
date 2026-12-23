@@ -137,6 +137,45 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ---
 
+## 📊 Project Statistics
+
+<div align="center">
+
+<p>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/stargazers"><img src="https://img.shields.io/github/stars/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Stars"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/network/members"><img src="https://img.shields.io/github/forks/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Forks"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/issues"><img src="https://img.shields.io/github/issues/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="GitHub Issues"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/commits/main"><img src="https://img.shields.io/github/last-commit/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=166534" alt="Last Commit"/></a>
+  <img src="https://img.shields.io/github/repo-size/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="Repo Size"/>
+</p>
+
+<a href="https://www.star-history.com/#cecilyin147-hub/consulting-pm-toolkit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" width="100%" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+## 🎁 Support This Project
+
+If **Consulting PM Toolkit** saves you hours of executive prep, please consider giving the repository a **Star** — or buying Cecil a coffee to support continued open-source updates!
+
+<div align="center">
+
+| WeChat Reward (Cecil) |
+| :---: |
+| <img src="assets/wechat-reward.jpg" alt="WeChat Reward Code - Cecil" width="240" /> |
+| *Scan with WeChat to buy me a coffee* ☕ |
+
+</div>
+
+---
+
 ## Contributing & License
 
 Pull requests are welcome. Keep `SKILL.md` under 120 lines, place detailed blueprints inside `references/`, and verify behavioral changes against pressure scenarios before submitting.

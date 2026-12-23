@@ -137,6 +137,45 @@ python skills/consulting-pm-toolkit/scripts/generate_trackers.py \
 
 ---
 
+## 📊 Statistiques du projet
+
+<div align="center">
+
+<p>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/stargazers"><img src="https://img.shields.io/github/stars/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Stars"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/network/members"><img src="https://img.shields.io/github/forks/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=1B365D" alt="GitHub Forks"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/issues"><img src="https://img.shields.io/github/issues/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="GitHub Issues"/></a>
+  <a href="https://github.com/cecilyin147-hub/consulting-pm-toolkit/commits/main"><img src="https://img.shields.io/github/last-commit/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=166534" alt="Last Commit"/></a>
+  <img src="https://img.shields.io/github/repo-size/cecilyin147-hub/consulting-pm-toolkit?style=flat-square&color=4A4843" alt="Repo Size"/>
+</p>
+
+<a href="https://www.star-history.com/#cecilyin147-hub/consulting-pm-toolkit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=cecilyin147-hub/consulting-pm-toolkit&type=Date" width="100%" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+## 🎁 Soutenir le projet
+
+Si **Consulting PM Toolkit** vous fait gagner des heures de préparation exécutive, n'hésitez pas à ajouter une **Star** au dépôt ou à offrir un café à Cecil pour soutenir les prochaines mises à jour !
+
+<div align="center">
+
+| Soutien WeChat (Cecil) |
+| :---: |
+| <img src="assets/wechat-reward.jpg" alt="Code de soutien WeChat - Cecil" width="240" /> |
+| *Scanner avec WeChat pour offrir un café* ☕ |
+
+</div>
+
+---
+
 ## Contribution & Licence
 
 Les Pull Requests sont les bienvenues. Gardez `SKILL.md` sous 120 lignes, placez les guides détaillés dans `references/` et testez toute évolution sur des scénarios sous pression.
