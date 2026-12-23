@@ -11,6 +11,8 @@ Run projects with top-tier strategy consulting rigor across four lifecycle gates
 
 **Core principle:** Project success is ultimately judged by the decision-makers who depend on the outcome. Clarify their stated and unspoken expectations early, lock scope boundaries explicitly, work backwards from the final deliverable, and communicate in a no-surprises rhythm.
 
+**Language rule:** Always respond and draft deliverables in the user's language (English, Chinese, French, Korean, Japanese, etc.), keeping standard executive acronyms (`RAG`, `RACI`, `EAC`, `OKR`, `SCQ`, `MECE`) clear for the target audience.
+
 ---
 
 ## Step 1: Clarification Gate (Before Drafting)

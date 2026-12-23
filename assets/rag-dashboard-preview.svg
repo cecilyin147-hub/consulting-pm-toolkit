@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Sample Executive RAG Status Dashboard Output">
+  <rect x="0.5" y="0.5" width="1199" height="409" rx="14" fill="#FAF9F6" stroke="#DDD9D0" stroke-width="1"/>
+
+  <!-- Top Bar -->
+  <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#8A867E">SAMPLE DELIVERABLE  ·  1-PAGE STEERING COMMITTEE RAG SNAPSHOT</text>
+  <rect x="1012" y="22" width="144" height="24" rx="12" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="1084" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#991B1B">OVERALL: RED</text>
+
+  <!-- Action Title -->
+  <text x="44" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#141413">ERP Migration Is RED on Schedule Due to a 2-Week Vendor API Delay;</text>
+  <text x="44" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#1B365D">Approve Option B (Interim Batch Load) Today to Protect Q3 Go-Live</text>
+  <line x1="44" y1="120" x2="1156" y2="120" stroke="#DDD9D0" stroke-width="1"/>
+
+  <!-- 3 Health Dimension Cards -->
+  <rect x="44" y="138" width="356" height="84" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="62" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#991B1B">TIME / SCHEDULE  ·  RED</text>
+  <text x="62" y="186" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">Vendor API slipped 2 weeks on critical path;</text>
+  <text x="62" y="205" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">blocks E2E UAT unless Option B approved.</text>
+
+  <rect x="422" y="138" width="356" height="84" rx="8" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="440" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#166534">COST / BUDGET  ·  GREEN</text>
+  <text x="440" y="186" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">AC $410k vs. Budget $600k; EAC $595k (-0.8%).</text>
+  <text x="440" y="205" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">Option B adds $18k within contingency reserve.</text>
+
+  <rect x="800" y="138" width="356" height="84" rx="8" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="818" y="162" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#166534">QUALITY &amp; SCOPE  ·  GREEN</text>
+  <text x="818" y="186" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">Core ERP config 92% complete; zero P1 defects.</text>
+  <text x="818" y="205" font-family="-apple-system, sans-serif" font-size="12.5" fill="#2F2E2A">Out of Scope: compressing UAT or security gate.</text>
+
+  <!-- Decision Table -->
+  <rect x="44" y="240" width="1112" height="140" rx="8" fill="#FFFFFF" stroke="#DDD9D0" stroke-width="1"/>
+  <rect x="44" y="240" width="1112" height="32" rx="8" fill="#1B365D"/>
+  <rect x="44" y="262" width="1112" height="10" fill="#1B365D"/>
+  <text x="64" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">RECOVERY OPTION</text>
+  <text x="320" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">Q3 GO-LIVE</text>
+  <text x="500" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">COST DELTA</text>
+  <text x="670" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">KEY TRADE-OFF / DECISION</text>
+
+  <!-- Row A -->
+  <text x="64" y="297" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">A. Absorb Vendor Slip (Status Quo)</text>
+  <text x="320" y="297" font-family="-apple-system, sans-serif" font-size="12.5" fill="#991B1B">-2 weeks (Misses Q3)</text>
+  <text x="500" y="297" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">$0</text>
+  <text x="670" y="297" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">Breaches Q3 board commitment</text>
+  <line x1="44" y1="310" x2="1156" y2="310" stroke="#EFECE4" stroke-width="1"/>
+
+  <!-- Row B Highlighted -->
+  <rect x="45" y="311" width="1110" height="34" fill="#EEF4FF"/>
+  <text x="64" y="332" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1B365D">B. Interim Batch Load (Recommended)</text>
+  <text x="320" y="332" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#166534">On Time (0-wk slip)</text>
+  <text x="500" y="332" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1B365D">+$18k (in reserve)</text>
+  <text x="670" y="332" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1B365D">10-day nightly batch sync; live API cutover Wk +2</text>
+  <line x1="44" y1="345" x2="1156" y2="345" stroke="#EFECE4" stroke-width="1"/>
+
+  <!-- Row C -->
+  <text x="64" y="368" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">C. Phased Module Cutover</text>
+  <text x="320" y="368" font-family="-apple-system, sans-serif" font-size="12.5" fill="#B45309">Core On Time / 1 Late</text>
+  <text x="500" y="368" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">+$6k</text>
+  <text x="670" y="368" font-family="-apple-system, sans-serif" font-size="12.5" fill="#4A4843">Partial functionality at launch; needs BU sign-off</text>
+</svg>

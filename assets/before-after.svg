@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Before and After Comparison: Generic AI PM Output vs Consulting PM Toolkit">
+  <rect x="0.5" y="0.5" width="1199" height="469" rx="14" fill="#FAF9F6" stroke="#DDD9D0" stroke-width="1"/>
+
+  <text x="44" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8A867E">SIDE-BY-SIDE COMPARISON  ·  SAME PROMPT, DIFFERENT STANDARD</text>
+  <text x="44" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#141413">From Generic AI Filler to Boardroom-Ready Precision</text>
+
+  <!-- LEFT CARD: BEFORE -->
+  <rect x="44" y="102" width="538" height="332" rx="10" fill="#FFFFFF" stroke="#E2DCD3" stroke-width="1"/>
+  <rect x="44" y="102" width="538" height="38" rx="10" fill="#F4F1EC"/>
+  <rect x="44" y="130" width="538" height="10" fill="#F4F1EC"/>
+  <line x1="44" y1="140" x2="582" y2="140" stroke="#E2DCD3" stroke-width="1"/>
+  <circle cx="68" cy="121" r="5" fill="#B91C1C"/>
+  <text x="82" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#7F1D1D">WITHOUT SKILL  ·  GENERIC AI PM SLOP</text>
+
+  <text x="68" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#7A766E">Project Status Update</text>
+  <text x="68" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8A867E">"Overall the team has been making strong progress across</text>
+  <text x="68" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8A867E">all workstreams! We are working closely with the vendor on</text>
+  <text x="68" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8A867E">a minor API timing adjustment and remain optimistic..."</text>
+
+  <line x1="68" y1="252" x2="558" y2="252" stroke="#EEEAE2" stroke-width="1"/>
+
+  <!-- Pain callouts -->
+  <text x="68" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#991B1B">×  Vague label heading ("Status Update") hides the point</text>
+  <text x="68" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#991B1B">×  Sugarcoats a 2-week critical-path slip in paragraph prose</text>
+  <text x="68" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#991B1B">×  No Out-of-Scope boundary or quantified trade-off options</text>
+  <text x="68" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#991B1B">×  Vague closing ("continue monitoring and align with team")</text>
+  <text x="68" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#991B1B">×  Zero decision ask, zero owners, zero due dates</text>
+
+  <!-- RIGHT CARD: AFTER -->
+  <rect x="618" y="102" width="538" height="332" rx="10" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5"/>
+  <rect x="618" y="102" width="538" height="38" rx="10" fill="#1B365D"/>
+  <rect x="618" y="130" width="538" height="10" fill="#1B365D"/>
+  <circle cx="642" cy="121" r="5" fill="#4ADE80"/>
+  <text x="656" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#FFFFFF">WITH CONSULTING PM TOOLKIT</text>
+
+  <!-- Action Title -->
+  <text x="642" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#141413">ERP Migration Is RED on Schedule (2-Wk Vendor API Slip);</text>
+  <text x="642" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#1B365D">Approve Option B Today to Protect Q3 Go-Live</text>
+
+  <!-- RAG Pills -->
+  <rect x="642" y="200" width="106" height="22" rx="4" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="695" y="215" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#991B1B">TIME: RED</text>
+
+  <rect x="758" y="200" width="120" height="22" rx="4" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+  <text x="818" y="215" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#166534">BUDGET: GREEN</text>
+
+  <rect x="888" y="200" width="124" height="22" rx="4" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+  <text x="950" y="215" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#166534">SCOPE: GREEN</text>
+
+  <line x1="642" y1="236" x2="1132" y2="236" stroke="#E5E1D8" stroke-width="1"/>
+
+  <!-- Win callouts -->
+  <text x="642" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Pyramid Principle + Action Title passes 10-second scan</text>
+  <text x="642" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Surfaces missing inputs via [Assumptions to Confirm] box</text>
+  <text x="642" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Compares 3 options (Status Quo / Batch / Phased) + trade-offs</text>
+  <text x="642" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Locks Out-of-Scope guardrails (UAT &amp; security non-negotiable)</text>
+  <text x="642" y="374" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Closes with concrete Action | Owner | Due Date table</text>
+  <text x="642" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#166534">✓  Loads only 2 matching playbooks — low token overhead</text>
+</svg>
